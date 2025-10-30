@@ -1,0 +1,11 @@
+CREATE DATABASE feedback_db;
+
+USE feedback_db;
+
+CREATE TABLE feedback (
+    id INT IDENTITY(1,1) PRIMARY KEY,
+    customer_name VARCHAR(100),
+    feedback_text TEXT,
+    sentiment VARCHAR(10)
+);
+
